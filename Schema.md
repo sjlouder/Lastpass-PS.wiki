@@ -1,6 +1,9 @@
 This page contains some notes on the blob schema. Anything with a question mark is a guess.
 
-Key | Value
+The Blob is made up of "chunks"
+A chunk is made up of a 4 character type key, a 4 byte big-endian length, and a payload equal to the value of the length in bytes.
+
+Key | Type
 ----|----
 AACF|App account fields
 AACT|App accounts
