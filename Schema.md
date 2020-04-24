@@ -17,7 +17,7 @@ BBTE|?
 CBCU|?
 DOTE|?
 ENCU|?
-ENDM|?
+ENDM|End marker?
 ENTA|Company admin
 ENTM|Enterprise model
 ENTO|Enterprise offering
